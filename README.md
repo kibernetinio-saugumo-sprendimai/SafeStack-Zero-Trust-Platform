@@ -1,5 +1,7 @@
 # SafeStack Zero Trust
 
+> **Release status:** `TECHNICAL_PREVIEW` (`v0.2.0-rc.1` MVP) — local-first policy decision library and CLI. **This MVP does not modify firewall rules, network interfaces, or OS privileges.** See [`SECURITY.md`](SECURITY.md) and [`CHANGELOG.md`](CHANGELOG.md).
+
 Local-first policy decision engine for devices, users, resources and actions.
 It applies **default deny**, checks device posture, records every decision in
 SQLite, and provides an Ed25519 signing foundation for policy bundles.
